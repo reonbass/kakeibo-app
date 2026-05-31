@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>家計簿アプリ</title>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <div class="header">
+    <div> 家計簿</div>
+    <button class="info-btn">ⓘ</button>
+  </div>
+
+  <!-- ホーム -->
+<div class="page active">
+    <div class="hero-card">
+      
+     <div class="hero-top">
+        <div>
+          <div class="hero-label">今月の残高</div>
+          <div class="hero-balance" id="balance">¥0</div>
+        </div>
+        <div class="hero-icon"></div>
+      </div>
+
+      <div class="hero-mini">
+
+        <div class="mini-box">
+          <div class="mini-title">入金</div>
+          <div class="mini-price" id="incomeText">¥0</div>
+        </div>
+
+        <div class="mini-box">
+          <div class="mini-title">出金</div>
+          <div class="mini-price" id="expenseText">¥0</div>
+        </div>
+
+      </div>
+
+    </div>
+
+<div class="dashboard-grid">
+
+  <div class="card income-chart">
+    <div class="section-title">月別入金</div>
+    <canvas id="incomeChart"></canvas>
+  </div>
+
+  <div class="card pie-chart">
+    <div class="section-title">今月の支出割合</div>
+    <canvas id="pieChart"></canvas>
+  </div>
+
+  <div class="card expense-chart">
+    <div class="section-title">月別出金</div>
+    <canvas id="expenseChart"></canvas>
+  </div>
+
+  <div class="card input-card">
+
+    <div class="section-title">追加</div>
+
+    <select id="type">
+      <option value="income">入金</option>
+      <option value="expense">出金</option>
+    </select>
+
+    <input id="name" placeholder="内容">
+    <input id="price" type="number" placeholder="金額">
+    <input id="date" type="date">
+
+    <button class="save-btn" onclick="addItem()">保存</button>
+
+  </div>
+
+</div>
+
+ 
+
+</div>
+
+</div>
+
+  <!-- 入力 -->
+  <div class="card input-card">
+    <div class="section-title">追加</div>
+
+    <select id="type">
+      <option value="income">入金</option>
+      <option value="expense">出金</option>
+    </select>
+
+    <input id="name" placeholder="内容">
+    <input id="price" type="number" placeholder="金額">
+    <input id="date" type="date">
+
+    <button class="save-btn" onclick="addItem()">保存</button>
+  </div>
+
+</div> <!-- home-top -->
+
+</div> <!-- homePage -->
+
+
+
+
+</div>
+
+
+
+
+</div>
+
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>

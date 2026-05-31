@@ -1,0 +1,190 @@
+*{
+  box-sizing: border-box;
+}
+
+body{
+  margin:0;
+  font-family:sans-serif;
+  background:#111;
+  color:white;
+  height:100vh;
+  overflow-y:auto;
+}
+
+.app{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+
+.header{
+  height:56px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0 16px;
+  font-weight:bold;
+  flex-shrink:0;
+}
+
+.info-btn{
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  border:none;
+  background:#2a2a2a;
+  color:white;
+}
+
+.page{
+  display:block;
+  padding:10px 14px 20px;
+  overflow-y:auto;
+}
+
+
+.card{
+  background:#1b1b1b;
+  border-radius:16px;
+  padding:14px;
+  margin-bottom:12px;
+}
+
+/* ヒーロー */
+.hero-card{
+  background:linear-gradient(135deg,#ff4655,#ff7b87);
+  border-radius:20px;
+  padding:16px;
+}
+
+.hero-top{
+  display:flex;
+  justify-content:space-between;
+}
+
+.hero-balance{
+  font-size:34px;
+  font-weight:bold;
+}
+
+.hero-mini{
+  display:flex;
+  gap:10px;
+  margin-top:10px;
+}
+
+.mini-box{
+  flex:1;
+  background:rgba(255,255,255,0.15);
+  padding:10px;
+  border-radius:12px;
+}
+
+.section-title{
+  font-weight:bold;
+  margin-bottom:8px;
+}
+
+.input-card input,
+.input-card select{
+  width:100%;
+  margin-top:14px;
+  padding:16px;
+  border-radius:12px;
+  border:none;
+  background:#2a2a2a;
+  color:white;
+  font-size:16px;
+}
+
+.input-row{
+  display:flex;
+  gap:8px;
+}
+
+.save-btn{
+  width:100%;
+  margin-top:16px;
+  padding:16px;
+  border:none;
+  border-radius:12px;
+  background:#ff4655;
+  color:white;
+  font-weight:bold;
+  font-size:16px;
+}
+
+
+
+canvas{
+  max-height:none;
+
+}
+
+
+/* グラフ側を大きく */
+
+
+/* 追加フォームも縦に広げる */
+.input-card{
+  flex:1;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  min-height:420px;
+}
+
+/* 入力を少し余白増やして使いやすく */
+.input-card input,
+.input-card select{
+  margin-top: 10px;
+  padding: 12px;
+}
+
+/* スマホ対策 */
+@media (max-width:600px){
+
+
+
+}
+
+
+.input-card{
+  gap:8px;
+}
+
+
+.income-chart,
+.expense-chart,
+.pie-chart,
+.input-card{
+  height:320px;
+}
+.dashboard-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+  margin-top:14px;
+}
+
+.dashboard-grid .card{
+  margin-bottom:0;
+}
+
+.income-chart,
+.expense-chart,
+.pie-chart{
+  height:420px;
+}
+
+.input-card{
+  min-height:420px;
+}
+
+.income-chart canvas,
+.expense-chart canvas,
+.pie-chart canvas{
+  width:100% !important;
+  height:100% !important;
+}
